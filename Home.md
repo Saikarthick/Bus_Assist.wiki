@@ -1,0 +1,1 @@
+## Done a vehicle tracking system that works using GPS and GSM technology, which would be the cheapest source of vehicle tracking and it would work as anti-theft system. It focuses on locating ,by sending a SMS(Short Messaging Service) to the targeted vehicle that need to be tracked. User using basic mobiles can also track the vehicle by sending a request via SMS manually.
